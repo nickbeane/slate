@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="CHANGELOG.md">Release history</a> &nbsp;|&nbsp; <a href="releases/1.0.md">Version 1.0</a>
+  <a href="CHANGELOG.md">Release history</a> &nbsp;|&nbsp; <a href="releases/1.0.1.md">Version 1.0.1</a>
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 | Application | Version | Released | Highlights | History |
 |---|---|---|---|---|
-| **Slate for iPad** | [1.0](releases/1.0.md) | December 21, 2026 | First numbered version, with version history inside the app | [All releases](CHANGELOG.md) |
+| **Slate for iPad** | [1.0.1](releases/1.0.1.md) | December 22, 2026 | Safety and security fixes across storage, backup, mathematics and handwriting | [All releases](CHANGELOG.md) |
 
 ## Overview
 

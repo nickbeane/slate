@@ -4,12 +4,13 @@
 
 Slate uses version numbers in the form *major.minor*, with a third number for small corrections. The same history appears inside the application, in Settings > Version History.
 
-**Current release:** [1.0](releases/1.0.md), December 21, 2026
+**Current release:** [1.0.1](releases/1.0.1.md), December 22, 2026
 
 ## December 2026
 
 | Version | Release | Date |
 |---|---|---|
+| [1.0.1](releases/1.0.1.md) | **Safety and security fixes**<br>Checked backups, safe handling of damaged files, fuller backups, and fixes for freezes and misread handwriting. | Dec 22 |
 | [1.0](releases/1.0.md) | **The first numbered version**<br>Brings together everything built so far, and adds version history and a What's New screen. | Dec 21 |
 
 ## Before version 1.0
