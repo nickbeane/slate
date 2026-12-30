@@ -38,7 +38,7 @@
 
 <p align="center">
   <strong>Slate isn't publicly available yet.</strong><br>
-  The current version is 1.0.1, and a faster, smoother one is being tested now. See the <a href="CHANGELOG.md">version history</a>.
+  The current version is 1.0.2, faster and steadier than before. See the <a href="CHANGELOG.md">version history</a>.
 </p>
 
 <p align="center"><sub>Designed and developed by Nicholas Beane. © 2026 Nicholas Beane. All rights reserved.<br>The source code is private. Nothing here may be copied, reused or redistributed without written permission. See the <a href="LICENSE.md">notice</a>.</sub></p>
